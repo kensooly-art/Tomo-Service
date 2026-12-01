@@ -2,5 +2,7 @@
   "name": "tomo korea travel",
   "description": "스마트폰 전용 한국 여행 컨시어지 예약 앱 (공항 서비스, 차량 서비스, 케리어 배송, 롯데월드 자유이용권)",
   "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
 }
