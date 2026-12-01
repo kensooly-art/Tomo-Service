@@ -27,7 +27,7 @@ export function isNightSurchargeTime(timeStr: string): boolean {
   return hour >= 22 || hour < 6 || (hour === 6 && minute === 0);
 }
 
-export function formatKRW(amount: number, lang: Language = 'ko'): string {
+export function formatKRW(amount: number, lang: Language = 'en'): string {
   const formatted = amount.toLocaleString('en-US');
   switch (lang) {
     case 'en':
@@ -63,7 +63,7 @@ export function buildWhatsAppHref(booking: SubmittedBooking): string {
 
 export function buildWhatsAppConfirmationHref(
   booking: SubmittedBooking,
-  lang: Language = 'ko'
+  lang: Language = 'en'
 ): string {
   const t = TRANSLATIONS[lang];
   const text = encodeURIComponent(
@@ -74,7 +74,7 @@ export function buildWhatsAppConfirmationHref(
 
 export function createAirportSubmission(
   data: AirportFormData,
-  lang: Language = 'ko'
+  lang: Language = 'en'
 ): SubmittedBooking {
   const t = TRANSLATIONS[lang];
   const vehicle = AIRPORT_VEHICLES.find((v) => v.id === data.vehicle) ?? AIRPORT_VEHICLES[0];
@@ -136,7 +136,7 @@ export function createAirportSubmission(
 
 export function createVehicleSubmission(
   data: VehicleFormData,
-  lang: Language = 'ko'
+  lang: Language = 'en'
 ): SubmittedBooking {
   const t = TRANSLATIONS[lang];
   const vehicle =
@@ -196,7 +196,7 @@ export function createVehicleSubmission(
 
 export function createLuggageSubmission(
   data: LuggageFormData,
-  lang: Language = 'ko'
+  lang: Language = 'en'
 ): SubmittedBooking {
   const t = TRANSLATIONS[lang];
   const route = LUGGAGE_ROUTES.find((r) => r.id === data.route) ?? LUGGAGE_ROUTES[0];
@@ -283,7 +283,7 @@ export function createLuggageSubmission(
 
 export function createLotteWorldSubmission(
   data: LotteWorldFormData,
-  lang: Language = 'ko'
+  lang: Language = 'en'
 ): SubmittedBooking {
   const t = TRANSLATIONS[lang];
   const adultTotal = data.adults * LOTTE_WORLD_PRICING.adult.discounted;

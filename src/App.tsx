@@ -23,7 +23,7 @@ import {
 import { buildMailtoHref } from './utils/emailFormatter';
 
 const STORAGE_KEY = 'tomo_korea_travel_bookings_v1';
-const LANG_STORAGE_KEY = 'tomo_korea_travel_lang_v1';
+const LANG_STORAGE_KEY = 'tomo_korea_travel_lang_v2';
 
 function getInitialLanguage(): Language {
   try {
@@ -34,7 +34,7 @@ function getInitialLanguage(): Language {
   } catch {
     // Ignore storage read errors
   }
-  return 'ko';
+  return 'en';
 }
 
 function CategoryNavIcon({
