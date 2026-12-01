@@ -1,5 +1,9 @@
 import { useState } from 'react';
 import { CarFront, Luggage, PlaneLanding, Ticket } from 'lucide-react';
+import airportBannerImg from '../assets/images/airport_transfer_photo_1796095886240.jpg';
+import lotteWorldBannerImg from '../assets/images/lotte_world_banner_1796092620300.jpg';
+import luggageBannerImg from '../assets/images/luggage_service_banner_1796092619349.jpg';
+import vehicleBannerImg from '../assets/images/vehicle_service_banner_1796092619340.jpg';
 import { Language, TRANSLATIONS } from '../i18n/translations';
 import { ServiceCategoryId } from '../types/booking';
 
@@ -9,10 +13,10 @@ interface ServiceBannerProps {
 }
 
 const IMAGE_MAP: Partial<Record<ServiceCategoryId, string>> = {
-  airport: '/src/assets/images/airport_transfer_photo_1796095886240.jpg',
-  vehicle: '/src/assets/images/vehicle_service_banner_1796092619340.jpg',
-  luggage: '/src/assets/images/luggage_service_banner_1796092619349.jpg',
-  lotteworld: '/src/assets/images/lotte_world_banner_1796092620300.jpg',
+  airport: airportBannerImg,
+  vehicle: vehicleBannerImg,
+  luggage: luggageBannerImg,
+  lotteworld: lotteWorldBannerImg,
 };
 
 function CategoryIcon({ categoryId }: { categoryId: ServiceCategoryId }) {
