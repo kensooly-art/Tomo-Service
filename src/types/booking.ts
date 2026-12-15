@@ -141,7 +141,7 @@ export const SERVICE_CATEGORIES: Array<{
     label: '롯데월드 자유이용권 구매',
     shortLabel: '롯데월드',
     subtitle: '성인·아동 종일 자유이용권 특별 할인 예매',
-    meta: '성인 45,000원 · 아동 33,000원 · 당일 신청 가능',
+    meta: '성인 45,000원 · 아동 38,000원 · 당일 신청 가능',
     leadTimeNotice: '당일 신청 가능',
   },
 ];
@@ -285,6 +285,6 @@ export const LOTTE_WORLD_PRICING = {
   },
   child: {
     regular: 50000,
-    discounted: 33000,
+    discounted: 38000,
   },
 };
